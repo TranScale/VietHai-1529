@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WebLab\\MvcMovie\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA165A0-9BEC-42D7-85B8-76AD7F7745AD}|Lab02\\Lab02.csproj|d:\\weblab\\mvcmovie\\lab02\\views\\helloworld\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACA165A0-9BEC-42D7-85B8-76AD7F7745AD}|Lab02\\Lab02.csproj|solutionrelative:lab02\\views\\helloworld\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA165A0-9BEC-42D7-85B8-76AD7F7745AD}|Lab02\\Lab02.csproj|d:\\weblab\\mvcmovie\\lab02\\views\\helloworld\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACA165A0-9BEC-42D7-85B8-76AD7F7745AD}|Lab02\\Lab02.csproj|solutionrelative:lab02\\views\\helloworld\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA165A0-9BEC-42D7-85B8-76AD7F7745AD}|Lab02\\Lab02.csproj|d:\\weblab\\mvcmovie\\lab02\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACA165A0-9BEC-42D7-85B8-76AD7F7745AD}|Lab02\\Lab02.csproj|solutionrelative:lab02\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA165A0-9BEC-42D7-85B8-76AD7F7745AD}|Lab02\\Lab02.csproj|d:\\weblab\\mvcmovie\\lab02\\controllers\\helloworldcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA165A0-9BEC-42D7-85B8-76AD7F7745AD}|Lab02\\Lab02.csproj|solutionrelative:lab02\\controllers\\helloworldcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA165A0-9BEC-42D7-85B8-76AD7F7745AD}|Lab02\\Lab02.csproj|d:\\weblab\\mvcmovie\\lab02\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACA165A0-9BEC-42D7-85B8-76AD7F7745AD}|Lab02\\Lab02.csproj|solutionrelative:lab02\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACA165A0-9BEC-42D7-85B8-76AD7F7745AD}|Lab02\\Lab02.csproj|d:\\weblab\\mvcmovie\\lab02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACA165A0-9BEC-42D7-85B8-76AD7F7745AD}|Lab02\\Lab02.csproj|solutionrelative:lab02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\WebLab\\MvcMovie\\Lab02\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Lab02\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\WebLab\\MvcMovie\\Lab02\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Lab02\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T03:56:32.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\WebLab\\MvcMovie\\Lab02\\Views\\HelloWorld\\Index.cshtml",
+              "RelativeDocumentMoniker": "Lab02\\Views\\HelloWorld\\Index.cshtml",
+              "ToolTip": "D:\\WebLab\\MvcMovie\\Lab02\\Views\\HelloWorld\\Index.cshtml",
+              "RelativeToolTip": "Lab02\\Views\\HelloWorld\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T03:53:25.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HelloWorldController.cs",
+              "DocumentMoniker": "D:\\WebLab\\MvcMovie\\Lab02\\Controllers\\HelloWorldController.cs",
+              "RelativeDocumentMoniker": "Lab02\\Controllers\\HelloWorldController.cs",
+              "ToolTip": "D:\\WebLab\\MvcMovie\\Lab02\\Controllers\\HelloWorldController.cs",
+              "RelativeToolTip": "Lab02\\Controllers\\HelloWorldController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T03:34:26.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Welcome.cshtml",
+              "DocumentMoniker": "D:\\WebLab\\MvcMovie\\Lab02\\Views\\HelloWorld\\Welcome.cshtml",
+              "RelativeDocumentMoniker": "Lab02\\Views\\HelloWorld\\Welcome.cshtml",
+              "ToolTip": "D:\\WebLab\\MvcMovie\\Lab02\\Views\\HelloWorld\\Welcome.cshtml",
+              "RelativeToolTip": "Lab02\\Views\\HelloWorld\\Welcome.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T04:08:24.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\WebLab\\MvcMovie\\Lab02\\Program.cs",
+              "RelativeDocumentMoniker": "Lab02\\Program.cs",
+              "ToolTip": "D:\\WebLab\\MvcMovie\\Lab02\\Program.cs",
+              "RelativeToolTip": "Lab02\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T03:36:52.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\WebLab\\MvcMovie\\Lab02\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Lab02\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\WebLab\\MvcMovie\\Lab02\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Lab02\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T04:02:07.642Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
